@@ -206,7 +206,7 @@ image 6.png
 
 * [WhatsMyName](https://whatsmyname.app/) - enumerate usernames across many different websites.
   * [WhatsMyName GitHub](https://github.com/WebBreacher/WhatsMyName)
-* [UserSearch](https://usersearch.org/index.php) - search engine for usernames.
+* [UserSearch](https://usersearch.com/) - search engine for usernames.
 * [Name Check](https://namechk.com/) - see if a username is available across multiple platforms.
 * [NameCheckup](https://namecheckup.com/)
 * [Sherlock](https://github.com/sherlock-project/sherlock) - hunt down social media accounts by username across social networks.
