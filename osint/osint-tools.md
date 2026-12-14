@@ -271,6 +271,7 @@ Social media is a huge part of the internet now - from personal accounts, busine
 * [Twitter's Advanced Search](https://twitter.com/search-advanced)
 * [Twopcharts](https://twopcharts.com/)
 * [Twitonomy](https://www.twitonomy.com/)
+* [twtData Trends](https://twtdata.com/twitter-trends/usa/) - Daily pages of trending topics and hashtags on X (Twitter) by country; the past week is free, older days need a subscription.
 
 #### Tools
 
@@ -308,6 +309,7 @@ Social media is a huge part of the internet now - from personal accounts, busine
 * [Toutatis](https://github.com/megadose/toutatis) - extract information from Instagram accounts such as emails & phone numbers.
 * [Who Posted What](https://www.whopostedwhat.com/) - finds posts on a date tagged with a location, for people who work in the public interest.
 * [Wopita](https://wopita.com/)
+* [IGDataHub](https://igdatahub.com/) - Public Instagram profile stats: followers, plus likes and comments on recent posts.
 
 ### Discord
 
