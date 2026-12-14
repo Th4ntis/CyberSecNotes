@@ -222,7 +222,7 @@ Social Media is huge a huge part of the internet now, from personal accounts, bu
 * [Twitter's Advanced Search](https://twitter.com/search-advanced)
 * [Twopcharts](https://twopcharts.com/)
 * [Twitonomy](https://www.twitonomy.com/)
-* [twtData Trends Archive](https://twtdata.com/twitter-trends/usa/) - Free daily archive of trending topics and hashtags on X (Twitter) by country.
+* [twtData Trends](https://twtdata.com/twitter-trends/usa/) - Daily pages of trending topics and hashtags on X (Twitter) by country; the past week is free, older days need a subscription.
 
 #### Tools
 
